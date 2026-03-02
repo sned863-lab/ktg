@@ -1,0 +1,9 @@
+{
+  "totalTrucks": 75,
+  "totalRecords": 125,
+  "totalCategories": 26,
+  "totalDowntimeHours": 511.6,
+  "averageKTG": 99.94,
+  "trucksWithIssues": 49,
+  "trucksAvailable": 75
+}

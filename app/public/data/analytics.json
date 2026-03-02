@@ -1,0 +1,316 @@
+{
+  "downtimeByCategory": [
+    {
+      "category": "Mechanical Failure",
+      "hours": 42.7
+    },
+    {
+      "category": "External Factor",
+      "hours": 36.8
+    },
+    {
+      "category": "Hydraulic Problem",
+      "hours": 35.4
+    },
+    {
+      "category": "Scheduled Maintenance",
+      "hours": 32.4
+    },
+    {
+      "category": "Топливная система",
+      "hours": 30.6
+    },
+    {
+      "category": "Tire/Track Damage",
+      "hours": 28.1
+    },
+    {
+      "category": "Система впуска",
+      "hours": 27.3
+    },
+    {
+      "category": "Electrical Issue",
+      "hours": 21.0
+    },
+    {
+      "category": "Waiting for Parts",
+      "hours": 18.1
+    },
+    {
+      "category": "Кабина оператора",
+      "hours": 18.0
+    },
+    {
+      "category": "Долив масла",
+      "hours": 16.8
+    },
+    {
+      "category": "Главный генератор GE",
+      "hours": 16.6
+    },
+    {
+      "category": "ТО - 6 (10000)",
+      "hours": 16.5
+    },
+    {
+      "category": "Система смазки",
+      "hours": 16.4
+    },
+    {
+      "category": "ТО - 3 (1000)",
+      "hours": 14.5
+    },
+    {
+      "category": "Рулевая система",
+      "hours": 12.3
+    },
+    {
+      "category": "Кузов",
+      "hours": 11.9
+    },
+    {
+      "category": "Корпус и рама",
+      "hours": 11.7
+    },
+    {
+      "category": "ТО - 4 (2000)",
+      "hours": 10.9
+    },
+    {
+      "category": "ТО - 0 (150)",
+      "hours": 10.9
+    },
+    {
+      "category": "Шкаф сопративления GE",
+      "hours": 10.8
+    },
+    {
+      "category": "Operator Error",
+      "hours": 9.6
+    },
+    {
+      "category": "Электрическая система 24 V",
+      "hours": 9.5
+    },
+    {
+      "category": "ТО - 1 (250)",
+      "hours": 8.6
+    },
+    {
+      "category": "Шкаф управления GE",
+      "hours": 7.8
+    },
+    {
+      "category": "Система выпуска ",
+      "hours": 7.7
+    },
+    {
+      "category": "ТО - 2 (500)",
+      "hours": 7.1
+    },
+    {
+      "category": "Гилравлическая система",
+      "hours": 6.1
+    },
+    {
+      "category": "Тормозная система",
+      "hours": 5.7
+    },
+    {
+      "category": "ТО - 5 (5000)",
+      "hours": 3.6
+    },
+    {
+      "category": "Ходовая система Шасси",
+      "hours": 3.5
+    },
+    {
+      "category": "Cистема охлаждения ДВС",
+      "hours": 2.7
+    }
+  ],
+  "downtimeByMonth": [
+    {
+      "month": "January",
+      "hours": 50.0
+    },
+    {
+      "month": "February",
+      "hours": 50.9
+    },
+    {
+      "month": "March",
+      "hours": 51.3
+    },
+    {
+      "month": "April",
+      "hours": 42.8
+    },
+    {
+      "month": "May",
+      "hours": 36.1
+    },
+    {
+      "month": "June",
+      "hours": 43.8
+    },
+    {
+      "month": "July",
+      "hours": 46.4
+    },
+    {
+      "month": "August",
+      "hours": 24.7
+    },
+    {
+      "month": "September",
+      "hours": 49.7
+    },
+    {
+      "month": "October",
+      "hours": 39.9
+    },
+    {
+      "month": "November",
+      "hours": 33.4
+    },
+    {
+      "month": "December",
+      "hours": 42.6
+    }
+  ],
+  "downtimeByTruck": [
+    {
+      "truck": "DT-004",
+      "hours": 26.0
+    },
+    {
+      "truck": "DT-003",
+      "hours": 23.5
+    },
+    {
+      "truck": "DT-005",
+      "hours": 22.5
+    },
+    {
+      "truck": "DT-001",
+      "hours": 21.5
+    },
+    {
+      "truck": "DT-002",
+      "hours": 20.5
+    },
+    {
+      "truck": "DT-227",
+      "hours": 16.6
+    },
+    {
+      "truck": "DT-228",
+      "hours": 16.0
+    },
+    {
+      "truck": "DT-007",
+      "hours": 15.0
+    },
+    {
+      "truck": "DT-215",
+      "hours": 14.8
+    },
+    {
+      "truck": "DT-270",
+      "hours": 14.5
+    },
+    {
+      "truck": "DT-206",
+      "hours": 13.6
+    },
+    {
+      "truck": "DT-252",
+      "hours": 13.5
+    },
+    {
+      "truck": "DT-211",
+      "hours": 12.7
+    },
+    {
+      "truck": "DT-209",
+      "hours": 12.6
+    },
+    {
+      "truck": "DT-265",
+      "hours": 12.3
+    },
+    {
+      "truck": "DT-006",
+      "hours": 12.0
+    },
+    {
+      "truck": "DT-231",
+      "hours": 11.9
+    },
+    {
+      "truck": "DT-271",
+      "hours": 11.8
+    },
+    {
+      "truck": "DT-275",
+      "hours": 11.5
+    },
+    {
+      "truck": "DT-225",
+      "hours": 10.7
+    }
+  ],
+  "recordsByStatus": [
+    {
+      "status": "Completed",
+      "count": 107
+    },
+    {
+      "status": "In Progress",
+      "count": 18
+    }
+  ],
+  "categoryDistribution": [
+    {
+      "name": "Mechanical Failure",
+      "value": 42.7
+    },
+    {
+      "name": "External Factor",
+      "value": 36.8
+    },
+    {
+      "name": "Hydraulic Problem",
+      "value": 35.4
+    },
+    {
+      "name": "Scheduled Maintenance",
+      "value": 32.4
+    },
+    {
+      "name": "Топливная система",
+      "value": 30.6
+    },
+    {
+      "name": "Tire/Track Damage",
+      "value": 28.1
+    },
+    {
+      "name": "Система впуска",
+      "value": 27.3
+    },
+    {
+      "name": "Electrical Issue",
+      "value": 21.0
+    },
+    {
+      "name": "Waiting for Parts",
+      "value": 18.1
+    },
+    {
+      "name": "Кабина оператора",
+      "value": 18.0
+    }
+  ]
+}
